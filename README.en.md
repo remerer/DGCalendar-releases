@@ -6,17 +6,16 @@ DGCalendar is a Windows desktop calendar for viewing and managing Google Calenda
 
 ![DGCalendar monthly view with sample events and tasks](docs/images/calendar-example.png)
 
-The screenshot shows the app with sample data and the Korean interface. You can adjust the theme, background opacity, weekday colors and text size.
+This screenshot shows an earlier version with sample data and the Korean interface. You can adjust the theme, background effects, weekend and holiday shading, and text size.
 
-## What's new in v0.1.6
+## What's new in v0.1.7
 
-- **Jump to a month.** Select the month and year at the top of the calendar. Select the year to browse years by decade.
-- **Quick entry and editing.** The quick-entry field opens below existing items. When you edit a title, the cursor starts at the end and multi-day event bars stay in place.
-- **Tasks and details.** A progress indicator appears while a task's completion status is being saved. Long lists in the details window show how many more items you can scroll to see.
-- **Google sync.** DGCalendar now syncs changes per task list and reuses saved calendar and task lists. It checks the lists again when a source disappears or access changes. Automatic sync pauses while Windows is locked.
-- **Display recovery.** Fixed a problem that could leave the calendar stuck on a white screen after a graphics driver reset.
+- **Adjust the background with one slider.** Go to **Settings → Appearance → Background** and adjust **Intensity**. From 0 to 50, accent colors get richer. With **Advanced visual effects** on, blur increases too. From 51 to 100, the background becomes more opaque.
+- **Blur stays on while you move or resize the calendar.** Drag any edge or corner without losing the blurred background.
+- **The calendar and popups share the same theme.** Light and dark colors update together across the calendar, settings and details windows. The refresh button now has a transparent background. Thin outlines around text and icons fade as background opacity rises.
+- **Choose how weekends and holidays stand out.** Saturdays appear in blue, and Sundays and holidays in red. Turn on **Shade weekends and holidays** in **Settings → Appearance** to highlight the date cells too.
 
-To load items from a new calendar or task list created on the web, open **Settings → Account** and refresh.
+Use **0** for a transparent background, **50** for the strongest visible blur with advanced effects on, or **100** for a solid background.
 
 ## Features
 
@@ -24,7 +23,7 @@ To load items from a new calendar or task list created on the web, open **Settin
 - Connect Google Calendar and Google Tasks and choose which calendars to show.
 - Use local events and tasks offline without a Google account.
 - Double-click an empty part of a date to add an item quickly. You can change this action in Settings.
-- Choose a Light, Dark or System theme and adjust opacity, weekday colors and text size.
+- Choose a Light, Dark or System theme and adjust background effects, weekend and holiday shading, and text size.
 - Move, resize or lock the calendar, use it across monitors and start it with Windows.
 - Show anniversaries from selected calendars and highlight holidays.
 
@@ -36,8 +35,8 @@ DGCalendar runs on **Windows 10 version 1809 or later and Windows 11, x64**.
 
 | Edition | Download | When to choose it |
 |---|---|---|
-| **Standard (recommended)** | [DGCalendar v0.1.6](https://github.com/remerer/DGCalendar-releases/releases/download/v0.1.6/DGCalendar-0.1.6-win-x64.zip) | This edition may require the Microsoft Visual C++ x64 Redistributable. |
-| Static CRT | [DGCalendar v0.1.6 · Static CRT](https://github.com/remerer/DGCalendar-releases/releases/download/v0.1.6/DGCalendar-0.1.6-win-x64-static-crt.zip) | Choose this edition if you cannot install the extra runtime component. The app features are the same. |
+| **Standard (recommended)** | [DGCalendar v0.1.7](https://github.com/remerer/DGCalendar-releases/releases/download/v0.1.7/DGCalendar-0.1.7-win-x64.zip) | This edition may require the Microsoft Visual C++ x64 Redistributable. |
+| Static CRT | [DGCalendar v0.1.7 · Static CRT](https://github.com/remerer/DGCalendar-releases/releases/download/v0.1.7/DGCalendar-0.1.7-win-x64-static-crt.zip) | Choose this edition if you cannot install the extra runtime component. The app features are the same. |
 
 1. Download and extract the entire ZIP.
 2. Open `DGCalendar.exe` in the extracted `DGCalendar` folder. Keep the files together.
